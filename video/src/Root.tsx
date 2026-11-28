@@ -10,6 +10,7 @@ import {V8Video, v8Total} from './V8Video';
 import {PorscheVideo, porscheTotal} from './PorscheVideo';
 import {PoloVideo, poloTotal} from './PoloVideo';
 import {NasaVideo, nasaTotal} from './NasaVideo';
+import {DifVideo, difTotal} from './DifVideo';
 import {MarcVideo, marcTotal} from './MarcVideo';
 import {XiaomiVideo, xiaomiTotal, FordVideo, fordTotal, StellantisVideo, stellantisTotal, AeroVideo, aeroTotal} from './NewsVideos';
 import {Overlay, SideCar, Flag, Helmet, Trophy, clamp01, easeOut} from './Sprites';
@@ -288,6 +289,7 @@ export const Root: React.FC = () => (
   <Composition id="Porsche" component={PorscheVideo as any} durationInFrames={porscheTotal} fps={30} width={1080} height={1920} />
   <Composition id="Polo" component={PoloVideo as any} durationInFrames={poloTotal} fps={30} width={1080} height={1920} />
   <Composition id="Nasa" component={NasaVideo as any} durationInFrames={nasaTotal} fps={30} width={1080} height={1920} />
+  <Composition id="Dif" component={DifVideo as any} durationInFrames={difTotal} fps={30} width={1080} height={1920} />
   <Composition id="Marc" component={MarcVideo as any} durationInFrames={marcTotal} fps={30} width={1080} height={1920} />
   <Composition id="Aero" component={AeroVideo as any} durationInFrames={aeroTotal} fps={30} width={1080} height={1920} />
   </>

@@ -1,0 +1,8 @@
+{"lineas":[
+"Imagina que una rueda de tu coche pisa hielo. Con un diferencial abierto, las dos ruedas reciben el mismo par, y no puede pasar de lo que aguanta la rueda que patina. Por ejemplo, setenta newton metro, y nada más.",
+"Primero, ¿para qué sirve? En una curva, la rueda de afuera recorre más camino que la de adentro, así que deben girar a distinta velocidad. El diferencial lo permite con un tren de engranes: las dos salidas giran distinto, pero su suma sigue proporcional a la entrada.",
+"El diferencial abierto reparte el mismo par a las dos ruedas y basta para coches de calle. El autoblocante resiste la diferencia de velocidad entre las ruedas y manda par a la que tiene agarre. Queda en medio entre el abierto y el bloqueado.",
+"Hay varios tipos. El sensible a la velocidad usa un acoplamiento viscoso con fluido de silicón. El sensible al par usa embragues con rampas. Y los electrónicos, como el del Polo GTI Clubsport de Volkswagen, controlan un embrague multidisco.",
+"En línea recta, si una rueda patina, el par pasa a la que sí agarra. En curva, la rueda interior recibe más par, lo que puede causar subviraje. Pero en coches potentes mejora la estabilidad y el manejo.",
+"El par va a donde hay agarre. Síguenos en Motor Specs."],
+"min_anim":[8,11,11,11,10,4],"voz":"em_alex"}
