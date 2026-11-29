@@ -31,6 +31,6 @@ Máximo 3 imágenes: portada + 2 de texto. Plantilla `video/src/Carousel.tsx`; s
 ## Publicar (SendIt, cuenta @motor.specs)
 - Subir el archivo a `videos/` o `carruseles/` del repo, push a `main`. URL pública: `https://raw.githubusercontent.com/sebastianmoralesp/motorspecs/main/<ruta>`.
 - Video: `mediaUrl` + `mediaType: "video"`. Carrusel: `mediaUrls` (2 a 10 imágenes) + `mediaType: "image"`. Antes: `validate_content`.
-- Pie de foto en español: gancho, 2–3 datos, llamado a seguir @motor.specs, línea de fuentes, ~8–10 hashtags mezclando grandes y de nicho (#F1 #Formula1 #Motorsport ...). Máx. 2,200 caracteres y 30 hashtags.
+- Pie de foto en español: gancho, 2–3 datos, llamado a seguir @motor.specs, línea de fuentes, **máx. 5 hashtags** (Instagram bajó el límite de 30 a 5 en dic-2025; con más de 5 el post puede fallar), todos en el pie de foto. Para llegar a público general, no solo aficionados: 2–3 de tema amplio (#Tecnología #Ciencia #Ingeniería #Energía #México), 1–2 del tema concreto (#Híbridos #AutosEléctricos #Baterías) y como máximo 1 de nicho de coches (#GolfGTI #Fórmula1). Nada de #viral/#reels/#explore. Poner las palabras que la gente busca dentro del texto del pie de foto, que pesa más que los hashtags. Máx. 2,200 caracteres.
 - Si `publish_content`/`schedule_content` da error de gateway: el resultado es incierto; revisar con `get_scheduled_posts`/`get_analytics` y avisar a Sebastián antes de reintentar.
 - Programar siempre con hora exacta en UTC calculada desde America/Mexico_City.
