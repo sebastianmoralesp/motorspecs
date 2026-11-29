@@ -22,3 +22,4 @@ Formato de cada línea:
 - 2026-11-27 · Motorsport · video · Ford GT41, regreso a Le Mans 2027 · https://www.instagram.com/reel/DgQs-GDhSjo/
 - 2026-11-27 · Motorsport · video · Stellantis apaga su motorsport de fábrica (Peugeot sale del WEC) · https://www.instagram.com/reel/DgQ6tGFudnU/
 - 2026-11-27 · F1/Mecánica · video · Aerodinámica F1: el doble de velocidad, cuatro veces la carga · https://www.instagram.com/reel/DgRIb_CNP-x/
+- 2026-11-28 · Aviación · video · NASA X-59 · https://www.instagram.com/reel/DgTtO3OhPYZ/
