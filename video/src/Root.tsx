@@ -12,6 +12,7 @@ import {PoloVideo, poloTotal} from './PoloVideo';
 import {NasaVideo, nasaTotal} from './NasaVideo';
 import {DifVideo, difTotal} from './DifVideo';
 import {HibVideo, hibTotal, SolidoVideo, solidoTotal, RegenVideo, regenTotal, GtiVideo, gtiTotal} from './Nov29Videos';
+import {BydVideo, bydTotal, FerrariVideo, ferrariTotal, H2Video, h2Total, TorqueVideo, torqueTotal} from './Nov30Videos';
 import {MarcVideo, marcTotal} from './MarcVideo';
 import {XiaomiVideo, xiaomiTotal, FordVideo, fordTotal, StellantisVideo, stellantisTotal, AeroVideo, aeroTotal} from './NewsVideos';
 import {Overlay, SideCar, Flag, Helmet, Trophy, clamp01, easeOut} from './Sprites';
@@ -297,5 +298,9 @@ export const Root: React.FC = () => (
   <Composition id="Solido" component={SolidoVideo as any} durationInFrames={solidoTotal} fps={30} width={1080} height={1920} />
   <Composition id="Regen" component={RegenVideo as any} durationInFrames={regenTotal} fps={30} width={1080} height={1920} />
   <Composition id="Gti" component={GtiVideo as any} durationInFrames={gtiTotal} fps={30} width={1080} height={1920} />
+  <Composition id="Byd" component={BydVideo as any} durationInFrames={bydTotal} fps={30} width={1080} height={1920} />
+  <Composition id="Ferrari" component={FerrariVideo as any} durationInFrames={ferrariTotal} fps={30} width={1080} height={1920} />
+  <Composition id="H2" component={H2Video as any} durationInFrames={h2Total} fps={30} width={1080} height={1920} />
+  <Composition id="Torque" component={TorqueVideo as any} durationInFrames={torqueTotal} fps={30} width={1080} height={1920} />
   </>
 );
