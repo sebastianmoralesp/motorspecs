@@ -27,3 +27,5 @@ Formato de cada línea:
 - 2026-11-29 · Autos/México · video · Híbridos y eléctricos en México · https://www.instagram.com/reel/DgVvscjyUOK/
 - 2026-11-29 · Energía · video · Baterías de estado sólido · https://www.instagram.com/reel/DgV9bjSo7gx/
 - 2026-11-29 · Mecánica/EV · video · Frenado regenerativo · https://www.instagram.com/reel/DgWLKVPB42_/
+- 2026-11-28 · MotoGP · video · Marc Márquez se retira · publicado (confirmado por Sebastián; SendIt lo marcó como fallido; URL pendiente)
+- 2026-11-28 · Autos/EV · video · VW ID. Polo GTI Clubsport · publicado (confirmado por Sebastián; SendIt lo marcó como fallido; URL pendiente)
