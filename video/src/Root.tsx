@@ -13,6 +13,7 @@ import {NasaVideo, nasaTotal} from './NasaVideo';
 import {DifVideo, difTotal} from './DifVideo';
 import {HibVideo, hibTotal, SolidoVideo, solidoTotal, RegenVideo, regenTotal, GtiVideo, gtiTotal} from './Nov29Videos';
 import {BydVideo, bydTotal, FerrariVideo, ferrariTotal, H2Video, h2Total, TorqueVideo, torqueTotal} from './Nov30Videos';
+import {DaytonaVideo, daytonaTotal, Gen4Video, gen4Total} from './Dec1Videos';
 import {MarcVideo, marcTotal} from './MarcVideo';
 import {XiaomiVideo, xiaomiTotal, FordVideo, fordTotal, StellantisVideo, stellantisTotal, AeroVideo, aeroTotal} from './NewsVideos';
 import {Overlay, SideCar, Flag, Helmet, Trophy, clamp01, easeOut} from './Sprites';
@@ -302,5 +303,7 @@ export const Root: React.FC = () => (
   <Composition id="Ferrari" component={FerrariVideo as any} durationInFrames={ferrariTotal} fps={30} width={1080} height={1920} />
   <Composition id="H2" component={H2Video as any} durationInFrames={h2Total} fps={30} width={1080} height={1920} />
   <Composition id="Torque" component={TorqueVideo as any} durationInFrames={torqueTotal} fps={30} width={1080} height={1920} />
+  <Composition id="Daytona" component={DaytonaVideo as any} durationInFrames={daytonaTotal} fps={30} width={1080} height={1920} />
+  <Composition id="Gen4" component={Gen4Video as any} durationInFrames={gen4Total} fps={30} width={1080} height={1920} />
   </>
 );
