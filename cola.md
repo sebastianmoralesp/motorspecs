@@ -29,3 +29,7 @@ Formato de cada línea:
 - 2026-11-29 · Mecánica/EV · video · Frenado regenerativo · https://www.instagram.com/reel/DgWLKVPB42_/
 - 2026-11-28 · MotoGP · video · Marc Márquez se retira · publicado (confirmado por Sebastián; SendIt lo marcó como fallido; URL pendiente)
 - 2026-11-28 · Autos/EV · video · VW ID. Polo GTI Clubsport · publicado (confirmado por Sebastián; SendIt lo marcó como fallido; URL pendiente)
+- 2026-11-28 · Autos · video · Porsche 718 Boxster · https://www.instagram.com/reel/DgWX4iqTi5w/
+- 2026-11-29 · Autos · video · Golf GTI 1976 · https://www.instagram.com/reel/DgWY5XGKBeb/
+- 2026-11-30 · Motorsport · video · Ferrari, congelamiento de motores · https://www.instagram.com/reel/DgYbW1vhZlA/
+- 2026-11-30 · Energía · video · Mercedes NextGenH2 (hidrógeno) · https://www.instagram.com/reel/DgYpFw9Nw_7/
