@@ -35,3 +35,6 @@ Formato de cada línea:
 - 2026-11-30 · Energía · video · Mercedes NextGenH2 (hidrógeno) · https://www.instagram.com/reel/DgYpFw9Nw_7/
 - 2026-12-01 · F1 · video · Verstappen en Daytona · https://www.instagram.com/reel/DgbAJs-B4Xg/
 - 2026-12-01 · Motorsport/EV · video · Formula E Gen4 · https://www.instagram.com/reel/DgbUv8ctOCz/
+- 2026-12-12 · Aviación/Energía · video · Airbus y Toshiba, motor superconductor para aviones de hidrógeno · https://www.instagram.com/reel/Dg3U5YEBTaB/
+- 2026-12-12 · Autos · video · Nuevo Nissan Skyline, presentación 14 dic · https://www.instagram.com/reel/Dg3ioOvR54L/
+- 2026-12-12 · Motorsport · video · WRC 2027, superlicencia de rally · https://www.instagram.com/reel/Dg3wXCvtoND/
