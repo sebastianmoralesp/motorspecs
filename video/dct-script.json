@@ -1,0 +1,8 @@
+{"lineas":[
+"Una caja de doble embrague cambia de marcha en centésimas de segundo. ¿Cómo lo logra?",
+"Son dos cajas en una. Un eje lleva las marchas impares, primera, tercera y quinta. El otro lleva las pares. Y cada uno tiene su propio embrague.",
+"Aceleras en primera, y la segunda ya está puesta en el otro eje. Al cambiar, un embrague se abre y el otro se cierra, sin que el motor deje de empujar.",
+"En un manual, pisas el embrague y se interrumpe el par. Aquí lo hace la computadora, casi sin interrupción. Y en un turbo, la presión no cae.",
+"Porsche la probó en el nueve cincuenta y seis en mil novecientos ochenta y tres. En mil novecientos ochenta y seis, el nueve sesenta y dos ganó con ella. Y en dos mil tres llegó al Golf R treinta y dos de Volkswagen, la primera de serie.",
+"La siguiente marcha ya estaba lista. Síguenos en Motor Specs."],
+"min_anim":[5,9,10,9,12,4],"voz":"em_alex"}
