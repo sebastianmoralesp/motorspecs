@@ -38,3 +38,5 @@ Formato de cada línea:
 - 2026-12-12 · Aviación/Energía · video · Airbus y Toshiba, motor superconductor para aviones de hidrógeno · https://www.instagram.com/reel/Dg3U5YEBTaB/
 - 2026-12-12 · Autos · video · Nuevo Nissan Skyline, presentación 14 dic · https://www.instagram.com/reel/Dg3ioOvR54L/
 - 2026-12-12 · Motorsport · video · WRC 2027, superlicencia de rally · https://www.instagram.com/reel/Dg3wXCvtoND/
+- 2026-12-15 · F1 · video · Vasseur renuncia a Ferrari · https://www.instagram.com/reel/Dg_X5DnsR1h/
+- 2026-12-15 · Mecánica · video · Caja de doble embrague · https://www.instagram.com/reel/Dg_ewKEq9lB/
