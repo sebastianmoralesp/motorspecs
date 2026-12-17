@@ -40,5 +40,6 @@ Formato de cada línea:
 - 2026-12-12 · Motorsport · video · WRC 2027, superlicencia de rally · https://www.instagram.com/reel/Dg3wXCvtoND/
 - 2026-12-15 · F1 · video · Vasseur renuncia a Ferrari · https://www.instagram.com/reel/Dg_X5DnsR1h/
 - 2026-12-15 · Mecánica · video · Caja de doble embrague · https://www.instagram.com/reel/Dg_ewKEq9lB/
-- 2026-12-16 · Programado (pendiente de publicar) · Motorsport/EV · video · Formula E GEN4 debuta en CDMX · 7:30 pm CDMX · SendIt ae5d5b84-efed-41bb-81c1-9c7fa15240d1
+- 2026-12-15 · Motorsport · video · Dakar 2027 · https://www.instagram.com/reel/Dg_lnRqM5O0/
+- 2026-12-16 · Motorsport/EV · video · Formula E GEN4 debuta en CDMX · https://www.instagram.com/reel/DhCAHB5OUfw/
 - 2026-12-16 · Programado (pendiente de publicar) · Aviación · video · Boeing 777X, sello del GE9X · 9:00 pm CDMX · SendIt 453e2ebe-4a50-4272-9c9c-884beff2b2b7
