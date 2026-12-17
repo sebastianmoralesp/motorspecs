@@ -1,111 +1,120 @@
-Menú del 2026-12-16 (miércoles) — generado 1 pm CDMX
+Menú del 2026-12-17 (jueves) — generado 1 pm CDMX
 
-> Cola (cola.md) vacía: no hay guardados. Ya publicados recientemente (no repetir): Vasseur/Ferrari (15 dic), caja doble embrague (15 dic), Skyline presentación (12 dic), Airbus-Toshiba (12 dic), WRC superlicencia (12 dic), Formula E Gen4 genérico (1 dic), aerodinámica F1, frenado regenerativo, diferencial, motor rotativo, V8 cross/flat-plane, baterías estado sólido, híbridos MX.
-> Nota: en `videos/` quedan 3 mp4 sin anotar en cola: byd-alemania-hambach, caballos-vs-torque, dakar-2027-2026-12-15 (revisar en Limpieza).
-> Saturación en IG/TikTok/YouTube NO se pudo medir con las herramientas de búsqueda; el criterio de saturación se basa en cobertura de prensa.
+> Cola (cola.md): vacía de pendientes. Sin guardados.
+> Ya publicados/programados (no repetir): Vasseur/Ferrari, caja doble embrague, Dakar 2027, Formula E GEN4 en CDMX, Boeing 777X/GE9X (programado 16 dic), Skyline, Airbus-Toshiba, WRC superlicencia, aerodinámica F1, frenado regenerativo, diferencial, motor rotativo, V8 cross/flat-plane, baterías de estado sólido, híbridos MX, Ferrari 499 P2 (nombre anunciado 4 dic; no es fresco).
+> Nota: no hubo acceso a la carpeta "Contenido Monitor Automotriz" (ejecución en la nube). Saturación en IG/TikTok/YouTube NO se pudo medir con las herramientas; el criterio se basa en cobertura de prensa.
+> Videos sueltos en `videos/` sin anotar: revisar en Limpieza.
 
 ## 📰 NOTICIAS
 
-### 1 ⚡ Tesla "Assisted Driving" (ex FSD) aprobado en toda la UE
-- Qué pasó: el 15 dic el comité técnico TCMV de la UE votó por mayoría cualificada (≥15 países y ≥65 % población) permitir el sistema en los 27 países; ya estaba en 12. Decisión formal de la Comisión esperada en enero 2027.
-- Por qué importa: primer sistema nivel 2 manos libres en cualquier carretera aprobado en la UE.
-- Nivel de conversación: ALTO (Reuters, AP, Euronews, Electrek, Automotive World, El Economista).
-- Formato: CARRUSEL (breaking). Ventana: publicar hoy.
-- Ángulo: "qué cambia vs el FSD de EE. UU.": renombrado, margen sobre el límite de velocidad de 50 % a 10 %, monitoreo del conductor más estricto, suscripción 99 €/mes, sigue siendo nivel 2 (el conductor responsable). Sin "Mad Max".
-- Datos clave: 12 países ya lo tenían (Países Bajos aprobó en abril); Alemania, Francia y Suecia habían planteado dudas de seguridad.
-- Fuentes: https://www.euronews.com/2026/12/15/tesla-gets-green-light-for-assisted-driving-in-all-27-eu-countries · https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/ · https://www.automotiveworld.com/news/eu-member-states-approve-teslas-fsd-in-europe · https://www.eleconomista.com.mx/empresas/sistema-conduccion-asistida-tesla-obtiene-homologacion-toda-ue-20261215-849059.html · AP https://apnews.com/article/tesla-autonomous-full-self-driving-regulators-europe-musk-02a3e4627355828bf50df93b79e9b5ed
-- Frescura: 15 dic (≈24 h).
+### 1 ⚡ Ducati confirma a Raúl Fernández para sustituir a Marc Márquez (2027–2028)
+- Qué pasó: Ducati anunció hoy (17 dic) a Fernández como compañero de Pedro Acosta en el equipo oficial, por dos temporadas, tras acordar con Trackhouse su liberación.
+- Por qué importa: cierra la gran incógnita del paddock tras el retiro de Márquez, justo antes de la era de motos de 850 cc y llantas Pirelli en 2027.
+- Nivel de conversación: ALTO (confirmación oficial hoy, MotoGP, Crash, Motorsport.com; polémica por la ruptura de contrato con Trackhouse).
+- Formato: VIDEO corto 20–30 s (dato central en el primer segundo) o CARRUSEL si se quiere más rápido.
+- Datos clave: Fernández tiene 26 años; en 2026 logró 2 victorias de GP, 2 de sprint, 8 podios y 1 pole (MotoGP.com). Contrato de 2 años (2027 y 2028). Alineación nueva: Acosta + Fernández. Compensación a Trackhouse: cifras reportadas distintas (≈€6 m según Crash; £5 m según otro medio) → NO usar la cifra, "por confirmar". Pretemporada: Sepang 29–30 ene (según un medio; verificar antes de usar).
+- Fuentes: https://www.motogp.com/en/news/2026/12/17/raul-fernandez-wird-2027-und-2028-pedro-acostas-teamkollege-im-ducati-lenovo-team/1271541 · https://www.crash.net/motogp/news/1112344/1/raul-fernandez-officially-replaces-marc-marquez-ducati · https://www.motorsport.com/motogp/news/ducati-names-raul-fernandez-as-marc-marquezs-replacement-in-motogp/10883428
+- Frescura: hoy 17 dic. VENTANA: publicar hoy. Saturación: probablemente alta en medios de motos; ÁNGULO propuesto: "qué hereda Fernández" con datos de 2026 y el contexto de las 850 cc (no repetir la nota de retiro de Márquez del 28 nov).
 
-### 2 ⚡ La Eurocámara suaviza la prohibición de motores de combustión de 2035
-- Qué pasó: el 15 dic el Parlamento Europeo aprobó (363 a favor, 189 en contra, 102 abstenciones) su posición: objetivo de CO2 2035 de −100 % a −95 % (hasta 7.5 puntos compensables con acero bajo en carbono hecho en la UE; neto 87.5 %). Vehículos solo con combustibles renovables elegibles contarían como cero emisiones. Súper créditos: EV pequeños hechos en la UE (≤4.2 m) cuentan 1.4.
-- Por qué importa: abre la puerta a vender coches de gasolina/diésel nuevos después de 2035 en la UE.
-- Nivel de conversación: ALTO.
-- Formato: CARRUSEL. Ventana: publicar hoy o mañana a más tardar (los gobiernos de la UE votan su posición el jueves 17 dic; luego habrá negociación final).
-- Ángulo: "qué cambia y qué NO": no es una cancelación total; falta negociar con el Consejo; propuesta de la Comisión era −90 %.
-- Fuentes: Reuters (vía Euronext) https://live.euronext.com/en/financial-news/european-parliament-backs-easing-car-co2-emissions-targets · https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban/ · https://www.euronews.com/2026/12/15/meps-vote-to-scrap-eus-2035-combustion-engine-ban · https://www.europapress.es/motor/sector-00644/noticia-eurocamara-respalda-puedan-seguir-vendiendo-coches-combustion-mas-alla-2035-20261215172620.html
-- Frescura: 15 dic (≈24 h).
+### 2 ⚡ El Parlamento Europeo vota suavizar el veto a los motores de combustión en 2035
+- Qué pasó: el 15 dic el Parlamento Europeo adoptó su postura: meta de CO₂ de 2035 baja de 100 % a 95 %, con hasta 7.5 puntos compensables con acero verde europeo (neto ≈ 87.5 % de reducción vs 2021). Votos: 363 a favor, 189 en contra, 102 abstenciones. Ahora negocia con los gobiernos; los embajadores de la UE tratan el tema el 17 dic.
+- Por qué importa: abre la puerta a híbridos y motores de combustión después de 2035 y cambia lo que los fabricantes (y compradores) pueden esperar.
+- Nivel de conversación: ALTO (Politico, Euronews, AFP, ANSA, comunicado del Parlamento; reacciones de industria y ecologistas).
+- Formato: CARRUSEL de 3 imágenes (breaking news / regulación).
+- Datos clave: 100 % → 95 % (comunicado oficial); 7.5 pts compensables con acero verde UE; 363–189–102; vehículos eléctricos pequeños hechos en la UE (≤4.2 m) contarían como 1.4 coches ("super credits"); Comisión había propuesto 90 %; Francia y Alemania pactaron 90 % sin compensación (aún sin mayoría en el Consejo). Aún NO es ley. Nota: algunos medios dicen "95 %", otros "87.5 %": explicar que es lo mismo (95 % con 7.5 pts compensables).
+- Fuentes: https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban/ · https://www.euronews.com/2026/12/15/meps-vote-to-scrap-eus-2035-combustion-engine-ban · https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328/revised-co2-emission-targets-and-more-incentives-for-cleaner-cars · https://www.ansa.it/europa/en/news/2026/12/15/the-european-parliament-eases-restrictions-on-auto-emissions-allowing-for-greater_f1259699-aa06-44d6-99a9-0b60854fe123.html
+- Frescura: 15 dic (≈48 h). VENTANA: publicar hoy o mañana a más tardar. ÁNGULO: "qué cambia para quien compra un coche" y por qué no es ley todavía (evitar el resumen genérico).
 
-### 3 ⚡ EE. UU. acusa a México de "sobrecapacidad" industrial; la industria automotriz teme un doble arancel
-- Qué pasó: el 11 dic la USTR determinó bajo la Sección 301 que políticas de México (incluidos autos) crean exceso de capacidad; no fijó aranceles todavía ("en una fecha futura"). Se sumaría al arancel del 25 % de la Sección 232 sobre el contenido no estadounidense. Greer prevé dos anuncios: aranceles 301 y un posible acuerdo 232 para bajar aranceles a autos.
-- Por qué importa: EE. UU. absorbe ~2.7 de los 3.4 millones de vehículos ligeros que México exporta al año; EE. UU. importó ~US$157 mil millones en productos automotrices de México en 2025 (~39 % de sus importaciones de autos y partes).
-- Nivel de conversación: ALTO (México).
-- Formato: CARRUSEL (3 imágenes). Ventana: publicar hoy o mañana (puede haber anuncio en cualquier momento).
-- Ángulo México: qué significa para el precio y la producción de autos hechos en México; AMIA pide bajar el arancel de 25 % a 15 % (como Japón, Corea, UE).
-- Fuentes: USTR (oficial) https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and · EFE vía Infobae https://www.infobae.com/america/agencias/2026/12/15/la-industria-automotriz-de-mexico-teme-doble-golpe-arancelario-de-eeuu-y-exige-mejor-trato · https://forbes.com.mx/industria-automotriz-en-mexico-teme-doble-golpe-arancelario-de-eu-y-exige-mejor-trato/ · https://www.eleconomista.com.mx/empresas/ustr-alista-2-anuncios-sobre-mexico-aranceles-seccion-301-acuerdo-sobre-seccion-20261215-849075.html
-- Frescura: 11–15 dic.
+### 3 ⚡ La UE aprueba Tesla Assisted Driving (antes FSD Supervised) en los 27 países
+- Qué pasó: el 15 dic los estados miembros votaron (comité técnico de la Comisión) a favor de la aprobación en toda la UE. Sin votos en contra; 22 a favor y 1 abstención (Irish Times/Bloomberg-Reuters). El despliegue empieza cuando la Comisión publique la aprobación; Tesla espera fines de enero.
+- Por qué importa: primer sistema de asistencia con manos libres en cualquier camino aprobado en la UE (Ford BlueCruise solo en autopistas designadas).
+- Nivel de conversación: ALTO (Reuters, AP, BBC, RDW; críticas de ETSC y Noruega).
+- Formato: CARRUSEL de 3 imágenes (breaking news) o VIDEO corto.
+- Datos clave: renombrado a "Tesla Assisted Driving" en octubre; margen de exceso de velocidad bajó de 50 % a 10 %; suscripción €99/mes; requiere HW4 o posterior (RDW); ya estaba en 12 países de la UE; reportes mensuales de seguridad y trimestrales de conducta del conductor. Aviso: el conductor sigue siendo responsable, no es conducción autónoma.
+- Fuentes: https://www.investing.com/news/stock-market-news/eu-countries-approve-teslaassisted-driving-across-europe-5086909 (Reuters) · https://www.bbc.com/news/articles/cmd61d5d6dvxo · https://apnews.com/article/tesla-autonomous-full-self-driving-regulators-europe-musk-02a3e4627355828bf50df93b79e9b5ed · https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving · https://www.irishtimes.com/business/2026/12/15/tesla-secures-approval-to-roll-out-assisted-driving-across-the-eu/
+- Frescura: 15 dic. VENTANA: publicar hoy o mañana. Probablemente saturado; ÁNGULO: qué cambió respecto a EE. UU. (nombre, 10 %, monitoreo) y qué NO es.
 
-### 4 ⚡ GM: Sterling Anderson será presidente; Mark Reuss, vicepresidente
-- Qué pasó: GM anunció el 15 dic que Anderson (ex Aurora/Tesla, 43 años) sucede a Reuss como presidente y supervisará desarrollo de producto, software, diseño y compras; Reuss pasa a vicepresidente y conserva manufactura, ventas, motorsports, defensa. Ambos son vistos como candidatos a suceder a Mary Barra.
-- Por qué importa: señal de hacia dónde va GM (software/autonomía) y quién queda a cargo del motorsport de la marca.
-- Nivel de conversación: MEDIO-BAJO.
-- Formato: CARRUSEL. Ventana: publicar hoy o mañana; es la opción más débil de los ⚡, recomendable solo si hace falta completar.
-- Fuentes: Axios https://www.axios.com/2026/12/15/gm-ceo-mary-barra · Autoline https://www.autoline.tv/daily/ad-4441-gm-names-sterling-anderson-next-president-vw-strike-looms-after-failed-talks-toyota-targets-2028-for-city-autonomy/
-- Frescura: 15 dic.
+### 4 ⚡ Lancia vuelve a la categoría reina del WRC en 2027 con un kit Rally1
+- Qué pasó: Lancia, vía PH Sport y con apoyo de Stellantis Motorsport, correrá dos Ypsilon Rally2 HF Integrale convertidas con un kit Rally1. Pilotos: Yohan Rossel y Nikolay Gryazin; debut en el Rallye Monte-Carlo (21–24 ene).
+- Por qué importa: primera lucha por victorias absolutas desde 1993 de la marca con 10 títulos de constructores (Autosport: "34 años").
+- Nivel de conversación: MEDIO (Autosport, DirtFish, Motorsport.com; nostalgia fuerte entre aficionados).
+- Formato: VIDEO 30 s (historia con datos). Ilustrar con coche genérico, sin logos ni libreas.
+- Datos clave: kit €7,500 (Autosport); restrictor de 33 mm; 10 kg menos que un Rally2; ventaja de 10–15 hp sobre un Rally2 actual (Autosport); según otros medios 1.6 turbo ≈300 hp, 425 Nm, 1,230 kg (dato de segunda mano, "por confirmar"); exigencia FIA: 10 rondas y 2 coches mínimo; 2026: título de equipos de WRC2 con 4 victorias. Matiz: DirtFish aclara que no es una inscripción oficial de Lancia por recortes de Stellantis.
+- Fuentes: https://www.autosport.com/wrc/news/lancia-steps-up-to-wrc-top-class-in-2027/10882963/ · https://dirtfish.com/rally/lancia-will-compete-at-wrcs-top-level-in-2027/ · https://pitstopinsight.com/blog/lancia-ypsilon-rally1-wrc-2027-ph-sport/
+- Frescura: 15 dic. VENTANA: publicar hoy o mañana. ÁNGULO: "qué es un kit Rally1" y cuánto cuesta frente a un coche nuevo.
 
-### 5 Checo Pérez: "Este es mi último contrato" — se retira de F1 al final de 2029
-- Qué pasó: tras el GP de Abu Dhabi, Pérez dijo que el contrato con Cadillac (hasta fin de 2029) será el último; prioriza a su familia. Tiene 36 años, 304 GP; Cadillac no sumó puntos en 2026 (mejor resultado: 14º según AS México; 13º de Bottas en China según Motorsport.com).
-- Por qué importa: tres años de "gira de despedida" para el mexicano; contexto del proyecto Cadillac.
-- Nivel de conversación: ALTO en México, medio global. Noticia de ~6 días (no ⚡); sin saturar en tema de datos.
-- Formato: VIDEO (crónica con datos): trayectoria en números + qué debe mejorar Cadillac (drag, frenos, paradas).
-- Fuentes: https://www.autosport.com/f1/news/perez-to-end-f1-career-in-2029/10881959 · https://www.motorsport.com/f1/news/why-sergio-perez-will-end-his-f1-career-in-2029/10881936 · https://www.planetf1.com/news/sergio-perez-f1-retirement-2029-cadillac-contract · https://mexico.as.com/motor/checo-perez-confirma-su-retiro-de-la-formula-1-solo-le-quedan-tres-temporadas-con-cadillac-f202612-n
-- Frescura: 10 dic (datos "6 victorias" de PlanetF1; confirmar cifras antes de construir).
+### 5 BMW iX3 llega a 100,000 unidades: la subida de producción más rápida de la marca
+- Qué pasó: la planta de Debrecen (Hungría) produjo el iX3 número 100,000 (comunicado BMW del 16 dic), primer Neue Klasse de serie; ya trabaja con 3 turnos.
+- Por qué importa: muestra que un EV de 800 V con carga de 400 kW tiene demanda real.
+- Nivel de conversación: MEDIO (BMW, Electrek, InsideEVs).
+- Formato: CARRUSEL de 3 imágenes (datos).
+- Datos clave: 800 V; carga hasta 400 kW (372 km WLTP en 10 min); hasta 805 km WLTP (434 mi EPA); batería 112.3 kWh (Electrek). Tiempo exacto: BMW dice "menos de un año desde el arranque de serie"; InsideEVs cuenta 14 meses desde las primeras unidades de oct-2025 → usar solo "la rampa más rápida en la historia de BMW".
+- Fuentes: https://newsroom.bmwgroup.com/global/bmw-group-plant-debrecen-produced-the-100000th-bmw-ix3/ · https://electrek.co/2026/12/16/bmw-cant-build-new-ix3-fast-enough-after-record-start/ · https://insideevs.com/news/819055/bmw-ix3-100000-units-built/
+- Frescura: 16 dic. Sin ⚡ (valor medio). Puede esperar 1–2 días.
 
-### 6 La era GEN4 de Formula E arranca en CDMX el 16 de enero de 2027
-- Qué pasó: Jeddah se movió a abril; ahora la primera carrera con el GEN4 será el E-Prix de la Ciudad de México (Autódromo Hermanos Rodríguez), 16 ene, carrera 3:05 pm hora local. Porsche y Nissan ya mostraron libreas.
-- Datos clave: 450 kW en carrera (+50 % vs GEN3 Evo, 300 kW), 600 kW en Attack Mode (+71 % vs 350 kW), tracción total permanente, 0–200 km/h en 4.4 s, 335 km/h, batería 55 kWh, regeneración 700 kW.
-- Nivel de conversación: MEDIO-ALTO (México).
-- Formato: VIDEO. Aviso: ya hubo un video de Gen4 el 1 dic; usar ángulo distinto: "lo que verá México: 150 kW de diferencia entre modo carrera y Attack Mode" y el nuevo calendario.
-- Fuentes: FIA Formula E (oficial) https://www.fiaformulae.com/en/formula-e-gen4-unleashed · https://grandepremio.com/en/formula-e/formula-e-gen4-explained-everything-you-need-to-know-about-the-600kw-electric-race-car · https://www.race24.asia/en-us/articles/43965 · https://www.inkasports.net/en/20261215-fe-porsche-nissan-gen4-liveries/
-- Frescura: 11–16 dic.
+### 6 Cadillac y Herta se rechazan mutuamente: ¿y el piloto estadounidense? (con Checo Pérez de por medio)
+- Qué pasó: Cadillac mantuvo a Bottas junto a Checo Pérez para 2027; Herta rechazó el puesto de reserva y se va a IndyCar (Penske, Indy 500). Hoy The Race publica que Cadillac sigue queriendo un piloto estadounidense "en el momento adecuado" y apuesta por TWG/jóvenes (p. ej. Sebastian Wheldon, F3 con Trident).
+- Por qué importa: ángulo México: Pérez tiene contrato con Cadillac hasta 2029 (F1.com); ninguno de sus pilotos sumó puntos en 2026 (The Race, 18 nov).
+- Nivel de conversación: MEDIO (The Race, Autosport, F1.com; afición mexicana atenta a Checo).
+- Formato: VIDEO 30 s.
+- Datos clave: Herta, 26 años, logró la superlicencia (40 pts) con 6 FP1; Bottas retiró 9 veces en 2026; Pérez extensión hasta 2029; Herta: "I would say the door is closed". Base de hechos de principios de dic; lo nuevo del 17 dic es la declaración de Budkowski (solo The Race) → esa parte "por confirmar".
+- Fuentes: https://www.the-race.com/formula-1/cadillac-new-us-f1-driver-plan-after-herta-rejection/ · https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122 · https://www.formula1.com/en/latest/article/cadillac-confirm-bottas-will-remain-with-the-team-in-2027.2FzTQfliXlMixOPFUMpPB4
+- Frescura: 17 dic (parcial). Sin ⚡.
 
-### 7 Boeing 777X: falla la solución al sello del motor GE9X
-- Qué pasó: GE Aerospace dijo que una solución al problema de durabilidad del sello medio del GE9X no cumplió sus estándares en pruebas y busca otra; Boeing evalúa el impacto y las pruebas de certificación del 777-9 siguen. Pone en duda la primera entrega en 2027.
-- Nivel de conversación: MEDIO (prensa especializada y Reuters).
-- Formato: CARRUSEL o VIDEO corto (ingeniería de motor: qué es un sello y por qué importa en un turbofán gigante).
-- Fuentes: https://www.aerotime.aero/articles/boeing-777x-ge9x-engine-mid-seal-fix-fails · Reuters (citado por AeroTime) https://reuters.com/business/aerospace-defense/ge-aerospace-revise-engine-seal-design-boeing-777x-air-current-reports-2026-12-14/ · The Air Current https://theaircurrent.com/aircraft-development/boeing-777x-midseal-ge-ge9x-delay-plan-b-fix/
-- Frescura: 13–14 dic (confirmar detalles técnicos del sello al construir).
-
-### Otras vistas (no incluidas en el 7)
-- MotoGP: Ducati eligió a Raúl Fernández para sustituir a Márquez en el equipo de fábrica; acuerdo con Trackhouse (2 años); anuncio oficial pendiente. POR CONFIRMAR (solo Motorsport.com + un agregador). https://www.motorsport.com/motogp/news/ducati-chooses-raul-fernandez-to-replace-retired-marc-marquez/10882750
-- F1: McLaren pierde la revisión del castigo a Norris en Abu Dhabi → Red Bull 3º en constructores (485 pts), McLaren 4º a 1 punto; diferencia de premios ≈US$10 M; pruebas aerodinámicas 2027: 80 % vs 85 %. Solo medios secundarios (The Field, Racing Clothesline): POR CONFIRMAR con FIA. https://www.thefieldf1.com/news/digest/2026-12-15
-- Aston Martin: Wheatley, jefe de equipo desde el 1 ene 2027 (oficial, BBC/Autosport; 10 dic, ya no fresco). https://www.astonmartinf1.com/en-GB/news/announcement/aston-martin-aramco-welcomes-jonathan-wheatley-as-team-principal
-- Industria: Audi aprueba planta de US$4 mil millones en Georgia (VW); huelga posible en VW desde 1 ene; Volvo en conversaciones con Geely por plantas de Gante y Chengdu (confirmado por Volvo). Autoline https://www.autoline.tv/daily/ad-4441-gm-names-sterling-anderson-next-president-vw-strike-looms-after-failed-talks-toyota-targets-2028-for-city-autonomy/
-- Toyota: llamado a revisión de 122 mil Tundra/Sequoia híbridos por residuos en el motor (Motor1 y Car and Driver vía agregador; por verificar).
+### 7 Boeing entrega el primer 737-7 a Southwest, unos siete años tarde
+- Qué pasó: Boeing entregó el primer 737-7 (el MAX más pequeño y de más alcance) a Southwest (entrega contractual el 14 dic, salida el 15 dic). Servicio comercial previsto en el primer trimestre de 2027.
+- Por qué importa: cierra un retraso de años; Southwest tiene más de 240 pedidos.
+- Nivel de conversación: BAJO-MEDIO (Boeing, Reuters vía AirlineGeeks, Aero-News, Terminair).
+- Formato: CARRUSEL de 3 imágenes. Aviso: ya se publicó/programó el 777X ayer; considerar espaciar temas de Boeing.
+- Datos clave: FAA certificó el modelo en agosto (Cleared for Capital); más de 240 pedidos de Southwest; ~7 años de retraso (Terminair).
+- Fuentes: http://www.aero-news.net/FullsizeImage.cfm?do=main.textpost&id=48BA9439-03CB-440B-89F0-F4662CC6142B · http://terminair.com/brief/2026-12-15 · https://clearedforcapital.com/category/aircraft-finance/
+- Frescura: 15–16 dic. Sin ⚡.
 
 ## 🔧 TEMAS DE CONOCIMIENTO (evergreen, sin ⚡)
 
-### 8 Cómo frena un F1: de 330 km/h a casi cero en 2.75 s
-- Qué se explicaría: discos de carbono a 1,000–1,200 °C, ~5–6 g de deceleración, brake-by-wire y cómo el MGU-K ayuda a frenar atrás. Gancho: Monza, 209 mph a 55 mph en 350 m.
-- Por qué engancha: cifras extremas y comparación con un coche de calle (~1 g).
+### 8 ¿Qué pasa cuando se rompe una biela? (el motor "tira una biela")
+- Se explicaría: qué hace la biela (convierte el vaivén del pistón en giro del cigüeñal), qué fuerzas soporta y qué sigue cuando falla: el fragmento golpea el bloque y destruye el motor.
+- Por qué engancha: es el "motor fundido" que todos temen; se entiende en 35 s con animación.
 - Formato: VIDEO.
-- Datos clave: Rettifilo (Monza): 209→55 mph en 2.75 s, 350 m, pico ~5.5 g (Motorsport.com); discos a 1,000 °C+ y ~5 g (Mercedes F1); hasta 1,200 °C y 6 g (Raceteq); ventana útil de 350–550 °C (Brembo); recuperación hasta 350 kW de ~2,000 kW totales de frenado (Motorsport.com).
-- Fuentes: https://www.motorsport.com/f1/news/explaining-the-complicated-art-of-f1-braking/10852462 · https://www.mercedesamgf1.com/news/formula-one-brake-systems-explained · https://www.raceteq.com/articles/2024/07/inside-formula-1-brakes-the-science-and-materials-behind-how-f1-cars-decelerate · https://www.brembo.com/en/motorsport/formula1/ventilation-holes
-- Enganche de actualidad: Brembo rediseña frenos para 2027 por el cambio de reparto motor/eléctrico (solo The Field; no usar como dato).
+- Datos clave: la fuerza de inercia del pistón crece con el cuadrado de las rpm: a 1,000 rpm ≈ 50 veces su peso; a 10,000 rpm ≈ 5,000 veces (Engine Builder); presiones de combustión de 120–130 bar en motores de gasolina de alto rendimiento → ≈ 21,866 lb sobre un pistón de 4" a 120 bar (EPI). Causas comunes: falla de cojinete por falta de aceite, hidrobloqueo, válvula ingerida. Las bielas forjadas tienden a doblarse; las fundidas se rompen (Engine Builder).
+- Fuentes: https://www.enginebuildermag.com/2017/03/preventing-connecting-rod-failures/ · https://epi-eng.com/piston_engine_technology/forces_on_recip_components.htm · https://iris.unimore.it/bitstream/11380/1119106/8/POST%20PRINT_A%20repertoire%20of%20failure.pdf
 
-### 9 Cómo funciona un turbo (y por qué un motor chico hace potencia de uno grande)
-- Qué se explicaría: turbina movida por gases de escape, compresor, intercooler, más aire = más combustible = más potencia.
-- Por qué engancha: explica por qué casi todos los coches modernos son "downsized".
+### 9 Cómo funciona un turbo (y por qué gira a 200,000 rpm)
+- Se explicaría: gases de escape mueven una turbina que comprime el aire de admisión (más aire = más combustible = más potencia); intercooler, wastegate y el "turbo lag".
+- Por qué engancha: explica por qué un 2.0 litros hoy hace lo que antes un V8.
 - Formato: VIDEO.
-- Fuentes: https://www.garrettmotion.com/knowledge-center-category/oem/basic · https://www.cummins.com/components/turbochargers/how-a-turbocharger-works · https://www.caranddriver.com/features/a20772202/how-turbochargers-work
-- Cifras (rpm, presión de sobrealimentación) por verificar con 2 fuentes al construir.
+- Datos clave: giro típico de 200,000–300,000 rpm según Garrett (otras fuentes técnicas citan 60,000–120,000 rpm como rango típico en motores grandes → decir "decenas a cientos de miles de rpm según el tamaño"); la turbina trabaja a ≈ 1,000 °F (≈ 540 °C) en gasolina (Garrett); relación de presión del compresor ≈ 2.5 en motores típicos (MIT); la wastegate desvía gases para limitar la presión de sobrealimentación.
+- Fuentes: https://www.garrettmotion.com/news/newsroom/article/turbocharging-facts-from-garrett-motion/ · https://www.garrettmotion.com/knowledge-center-category/oem/basic/ · https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/6b7b9273297b0993ffad47a4f463b641_MIT2_61S17_lec20.pdf
 
-### 10 ¿Qué es una biela y qué pasa cuando se rompe?
-- Qué se explicaría: la pieza que une pistón y cigüeñal, causas de rotura (falta de aceite, sobrerrevolución, fatiga) y por qué "sacar un bloque por un costado" arruina el motor.
-- Por qué engancha: falla dramática y fácil de visualizar.
+### 10 Cómo frena un F1: de 300 km/h a cero en unos 4 segundos
+- Se explicaría: frenos de carbono que funcionan en caliente, energía cinética convertida en calor, frenado de ≈ 5 g, por qué se frena menos fuerte al final (la carga aerodinámica baja con la velocidad).
+- Por qué engancha: el "cuerpo" del piloto y los discos al rojo vivo; número impactante.
 - Formato: VIDEO.
-- Datos técnicos POR VERIFICAR con 2 fuentes (la búsqueda de hoy no devolvió fuentes útiles).
+- Datos clave: discos de carbono trabajan bien entre ≈ 400–800 °C y pueden superar 1,000 °C (F1.com 2019/2015; Mercedes: sube de ≈200 °C a más de 1,000 °C en menos de un segundo); frenado de 4–5.6 g según el punto (F1.com, Mercedes, F1technical); 300 km/h → 0 en unos 4 s (F1technical.net); el piloto aplica ≈ 4 veces su peso al pedal con 4 g (Mercedes). Cifras de reglamento (grosor, diámetro) han cambiado con los años: no usarlas sin verificar el reglamento 2026.
+- Fuentes: https://www.formula1.com/en/latest/article/under-pressure-why-brake-systems-feel-the-strain-in-canada.7CXceKaKp85uu52wrUhkjK · https://www.mercedesamgf1.com/news/insight-hitting-the-brakes-in-monza · https://www.f1technical.net/articles/2
+- Aviso: ya se publicó aerodinámica F1 y frenado regenerativo; este es distinto (frenado mecánico).
 
-### 11 Por qué un V8 suena distinto a un 4 cilindros
-- Qué se explicaría: orden de encendido, frecuencia de explosiones por vuelta, escape; comparación sin usar sonidos con derechos.
-- Por qué engancha: pregunta que todos se hacen.
-- Formato: VIDEO. Aviso: ya hubo un video de V8 cross-plane vs flat-plane (26 nov); enfocarlo en el "4 cilindros vs V8".
-- Datos técnicos POR VERIFICAR con 2 fuentes.
+### 11 ¿Por qué las llantas de carreras no tienen dibujo? (slicks, intermedias y lluvia)
+- Se explicaría: por qué una llanta lisa agarra más (más hule en contacto), por qué se vuelve un "esquí acuático" en mojado y cómo el dibujo expulsa agua.
+- Por qué engancha: pregunta que todo mundo se hace y conecta con la llanta de calle y la lluvia en CDMX.
+- Formato: CARRUSEL (comparativa slick vs intermedia vs lluvia) o VIDEO.
+- Datos clave: F1 usa llantas de 305 mm (frente) y 405 mm (atrás) (Pirelli); slicks sin dibujo; F1 corrió con ranuras de 1998 a 2008 y regresó a slicks en 2009 (F1.com); en mojado, una llanta intermedia expulsa decenas de litros de agua por segundo (cifras de Pirelli varían: 25–40 L/s por llanta intermedia según el artículo y el año → usar "decenas de litros por segundo"); regla Pirelli: si el tiempo por vuelta sube 10–12 % sobre el seco, toca intermedias.
+- Fuentes: https://www.pirelli.com/global/en-ww/race/racingspot/formula-1/when-it-s-time-to-change-from-slick-to-wet-tyres-in-formula-1-52943/ · https://web.archive.org/web/20190629121416/https:/www.formula1.com/en/championship/inside-f1/understanding-f1-racing/Tyres.html · https://www.pirelli.com/global/en-ww/road/cars/tyres/driving-safety-aquaplaning-the-help-comes-from-car-races-49725/
 
-### 12 ABS: ¿por qué lo prohibieron en F1 y es obligatorio en tu coche?
-- Qué se explicaría: qué hace el ABS, por qué F1 lo prohibió a inicios de los 90 y cómo hoy el freno trasero lo gestiona electrónica (brake-by-wire).
-- Por qué engancha: contraste coche de calle vs F1; "1 g tu coche vs 5 g F1".
-- Formato: CARRUSEL (comparativa) o VIDEO.
-- Fuentes parciales: https://www.formula1.com/en/latest/article/technical-analysis-brake-by-wire-systems-explained.1XQiBCFqA6WYZwLmb3JLxi (prohibición del ABS a principios de los 90); segunda fuente POR VERIFICAR.
+### 12 EREV vs híbrido vs enchufable: ¿qué es un "eléctrico de rango extendido"? (ligado a Hyundai Santa Fe EREV)
+- Se explicaría: en un EREV las ruedas las mueve el motor eléctrico y el motor de gasolina solo carga la batería; diferencia con híbrido y PHEV.
+- Por qué engancha: es la tendencia de 2027 (Hyundai, entre otros) y responde "¿me conviene sin cargadores?".
+- Formato: VIDEO (proceso/mecánica) o CARRUSEL comparativo.
+- Datos clave: Hyundai presentó el nuevo Santa Fe el 9 y 16 dic; versión EREV en la primera mitad de 2027 con más de 600 millas (≈ 966 km) de rango combinado; baterías de alto níquel de producción propia; se fabricará en Alabama; híbrido nuevo de 239 hp (antes 235) (Electrek 16 dic). Definición de EREV según Electrek/Hyundai.
+- Fuentes: https://electrek.co/2026/12/16/hyundai-unveils-new-santa-fe-soon-get-600-mile-extended-range-ev/ · https://electrek.co/2026/12/09/hyundai-santa-fe-sharp-new-look-high-tech-interior-images/ · https://www.hyundai.news/de/articles/press-releases/2026-ceo-investor-day.html
+- Aviso: la cifra de 600 millas es una meta de Hyundai, no una medición oficial.
 
----
-Reglas para el relevo de las 3 pm: elegir las más polémicas o recientes (máx. 3): prioridad sugerida 1 (Tesla UE), 2 (Eurocámara 2035) y 3 (USTR/México); completar con 8 (frenos F1) si hace falta. Programar a las 8:00 pm, 8:30 pm y 7:30 pm CDMX. Tema 2 y 3 son perecederos (anuncios previstos jueves/pronto).
+## Otras notas de energía (no entran al menú; solo una fuente cada una, "por confirmar")
+- CATL: 7 solicitudes de patentes de baterías de estado sólido (≈500 Wh/kg objetivo, producción a pequeña escala en 2027) — electrive 17 dic (cita CarNewsChina).
+- China instaló un récord de 123.3 GWh de baterías de EV en noviembre (CABIA vía CnEVPost/DatumDraft).
+- BYD Qin Plus EV de 3.ª generación: desde 99,900 yuan (≈ US$15,000), 505 km CLTC (solo Electrek).
+- México: VinFast compra la planta COMPAS en Aguascalientes por ≈ US$370 M (30 nov; El País, Expansión, Excélsior, Forbes México). No es fresco (17 días), pero sirve como carrusel "México" si faltan temas.
+
+## Criterios para la selección automática de las 3 pm
+- Más recientes/polémicas: 1 (Ducati/Fernández, hoy), 2 (UE 2035), 3 (Tesla UE). Mejor video: 1 y 4; mejor carrusel: 2, 3, 5.
+- Completar con tema de conocimiento: 9 (turbo) o 10 (frenos F1) si hay espacio.
