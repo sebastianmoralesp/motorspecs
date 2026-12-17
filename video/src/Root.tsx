@@ -19,6 +19,7 @@ import {AirbusVideo, airbusTotal, SkylineVideo, skylineTotal, WrcVideo, wrcTotal
 import {XiaomiVideo, xiaomiTotal, FordVideo, fordTotal, StellantisVideo, stellantisTotal, AeroVideo, aeroTotal} from './NewsVideos';
 import {Overlay, SideCar, Flag, Helmet, Trophy, clamp01, easeOut} from './Sprites';
 import {Gen4MxVideo, gen4mxTotal, Ge9xVideo, ge9xTotal} from './Dec16Videos';
+import {DucatiVideo, ducatiTotal, LanciaVideo, lanciaTotal, ErevVideo, erevTotal} from './Dec17Videos';
 import {VasseurVideo, vasseurTotal, DctVideo, dctTotal, DakarVideo, dakarTotal} from './Dec15Videos';
 
 const BG = '#0B0D10';
@@ -316,5 +317,8 @@ export const Root: React.FC = () => (
   <Composition id="Gen4Mx" component={Gen4MxVideo as any} durationInFrames={gen4mxTotal} fps={30} width={1080} height={1920} />
   <Composition id="Ge9x" component={Ge9xVideo as any} durationInFrames={ge9xTotal} fps={30} width={1080} height={1920} />
   <Composition id="Dakar" component={DakarVideo as any} durationInFrames={dakarTotal} fps={30} width={1080} height={1920} />
+  <Composition id="Ducati" component={DucatiVideo as any} durationInFrames={ducatiTotal} fps={30} width={1080} height={1920} />
+  <Composition id="Lancia" component={LanciaVideo as any} durationInFrames={lanciaTotal} fps={30} width={1080} height={1920} />
+  <Composition id="Erev" component={ErevVideo as any} durationInFrames={erevTotal} fps={30} width={1080} height={1920} />
   </>
 );
