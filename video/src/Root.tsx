@@ -18,6 +18,7 @@ import {MarcVideo, marcTotal} from './MarcVideo';
 import {AirbusVideo, airbusTotal, SkylineVideo, skylineTotal, WrcVideo, wrcTotal} from './Dec12Videos';
 import {XiaomiVideo, xiaomiTotal, FordVideo, fordTotal, StellantisVideo, stellantisTotal, AeroVideo, aeroTotal} from './NewsVideos';
 import {Overlay, SideCar, Flag, Helmet, Trophy, clamp01, easeOut} from './Sprites';
+import {Gen4MxVideo, gen4mxTotal, Ge9xVideo, ge9xTotal} from './Dec16Videos';
 import {VasseurVideo, vasseurTotal, DctVideo, dctTotal, DakarVideo, dakarTotal} from './Dec15Videos';
 
 const BG = '#0B0D10';
@@ -312,6 +313,8 @@ export const Root: React.FC = () => (
   <Composition id="Wrc" component={WrcVideo as any} durationInFrames={wrcTotal} fps={30} width={1080} height={1920} />
   <Composition id="Vasseur" component={VasseurVideo as any} durationInFrames={vasseurTotal} fps={30} width={1080} height={1920} />
   <Composition id="Dct" component={DctVideo as any} durationInFrames={dctTotal} fps={30} width={1080} height={1920} />
+  <Composition id="Gen4Mx" component={Gen4MxVideo as any} durationInFrames={gen4mxTotal} fps={30} width={1080} height={1920} />
+  <Composition id="Ge9x" component={Ge9xVideo as any} durationInFrames={ge9xTotal} fps={30} width={1080} height={1920} />
   <Composition id="Dakar" component={DakarVideo as any} durationInFrames={dakarTotal} fps={30} width={1080} height={1920} />
   </>
 );
