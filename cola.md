@@ -42,7 +42,7 @@ Formato de cada línea:
 - 2026-12-15 · Mecánica · video · Caja de doble embrague · https://www.instagram.com/reel/Dg_ewKEq9lB/
 - 2026-12-15 · Motorsport · video · Dakar 2027 · https://www.instagram.com/reel/Dg_lnRqM5O0/
 - 2026-12-16 · Motorsport/EV · video · Formula E GEN4 debuta en CDMX · https://www.instagram.com/reel/DhCAHB5OUfw/
-- 2026-12-16 · Programado (pendiente de publicar) · Aviación · video · Boeing 777X, sello del GE9X · 9:00 pm CDMX · SendIt 453e2ebe-4a50-4272-9c9c-884beff2b2b7
-- 2026-12-17 · Programado (pendiente de publicar) · MotoGP · video · Ducati confirma a Raúl Fernández · 4:00 pm CDMX · SendIt bb648757-7825-4fac-a2d9-5584a13a30ab
-- 2026-12-17 · Programado (pendiente de publicar) · WRC · video · Lancia vuelve a WRC1 en 2027 · 6:00 pm CDMX · SendIt ac44aa5f-0d4a-4bd3-a050-6db48c0e9a08
-- 2026-12-17 · Programado (pendiente de publicar) · Energía/Mecánica · video · EREV (Hyundai Santa Fe) · 8:00 pm CDMX · SendIt 341d1b73-2a5b-4f64-85f6-1766e5aef7e5
+- 2026-12-16 · Aviación · video · Boeing 777X, sello del GE9X · https://www.instagram.com/reel/DhCKaCNBf3f/
+- 2026-12-17 · MotoGP · video · Ducati confirma a Raúl Fernández · https://www.instagram.com/reel/DhEM3ziNoxW/
+- 2026-12-17 · WRC · video · Lancia vuelve a WRC1 en 2027 · https://www.instagram.com/reel/DhEamrHyM5s/
+- 2026-12-17 · Energía/Mecánica · video · EREV (Hyundai Santa Fe) · https://www.instagram.com/reel/DhEoVmVovcD/
