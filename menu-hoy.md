@@ -1,105 +1,115 @@
-Menú del 2026-12-19 (sábado) — generado 1 pm CDMX
+Menú del 2026-12-20 (domingo) — generado 1 pm CDMX
 
 > Cola (cola.md): vacía de pendientes. Sin guardados.
 > Sin acceso a la carpeta "Contenido Monitor Automotriz" (ejecución en la nube). La saturación en IG/TikTok/YouTube NO se pudo medir; el "nivel de conversación" se basa en cobertura de prensa y reacciones públicas.
-> Ya publicados en cola.md (no repetir): Vasseur, doble embrague, Dakar 2027, Formula E GEN4 CDMX, Boeing 777X/GE9X, Ducati–R. Fernández, Lancia WRC1, EREV Santa Fe, Skyline, Airbus–Toshiba, Antonelli campeón, V8 2030 F1, etc.
-> Aviso: en `videos/` del repo hay 2 archivos sin limpiar (byd-alemania-hambach.mp4, caballos-vs-torque.mp4) = contenido del 18 dic. NO está anotado en cola.md y SendIt no devolvió posts desde el 17 dic. Del menú del 18 dic (Togninalli/Ferrari, Denza Z, Lambiase, ley autos chinos, JetZero, Joy EV, Europa 34.4 %) no se sabe si se publicó algo: revisar antes de producir lo repetido.
+> Ya publicados (no repetir): Vasseur renuncia, doble embrague, Dakar 2027, Formula E GEN4 CDMX, Boeing 777X/GE9X, Ducati–R. Fernández, Lancia WRC1, EREV Santa Fe, Skyline, Airbus–Toshiba, V8 2030 F1 (carrusel), BYD Ti7 vs Defender (La Haya), Xiaomi SU7 Ultra vs Porsche, Verstappen en Daytona, híbridos/EV en México (29 nov), baterías de estado sólido, frenado regenerativo, diferencial, rotativo, V8 cross/flat-plane, aerodinámica F1 (doble velocidad), Mercedes NextGenH2.
+> Fecha de cobertura: noticias del 18–20 dic 2026.
 
-## 📰 NOTICIAS
+## 📰 NOTICIAS (⚡ primero)
 
-### 1. ⚡ Johnson se despide en el Daytona 500 con el #48; Bowman correrá con el #55
-- Qué pasó: Hendrick confirmó el 17 dic que Alex Bowman correrá el Ally Chevrolet #55 (su número de niño en dirt) en el Daytona 500 del 21 feb 2027, para prestarle el #48 a Jimmie Johnson en su última carrera de Cup con Legacy Motor Club (Lowe's regresa de patrocinador). El préstamo ya estaba anunciado desde el 26 jul; lo nuevo es el número de Bowman.
-- Por qué importa: Johnson, 7 títulos y 83 victorias, todos con el #48 de Hendrick (2 en Daytona 500). El #55 no se usaba en Cup desde 2022: 1,112 carreras y 13 victorias; la primera fue de Junior Johnson en 1955 (dato solo de Motorsport.com → por confirmar si se usa).
-- Nivel de conversación: MEDIO (alto en EE. UU.; bajo en México).
-- Formato: VIDEO 25 s. Ventana: publicar hoy o mañana a más tardar.
-- Ángulo: "Por qué un número vale más que un coche": la historia del #48 y del #55 en datos.
-- Fuentes: https://www.motorsport.com/nascar-cup/news/alex-bowman-to-run-no-55-in-2027-daytona-500-for-hendrick-motorsports/10883554 · https://www.hendrickmotorsports.com/news/2026/july/26/jimmie-johnson-to-return-to-no-48-car-number-for-final-nascar-cup-series-start-at-the-2027-daytona-500 · https://cltmercury.com/sports/alex-bowman-no-55-daytona-500-jimmie-johnson-no-48-2027 · https://fanbuzz.com/racing/nascar/alex-bowman-has-a-new-number-for-his-final-daytona-500-as-a-full-time-driver/
-- Frescura: 17–18 dic.
+### 1. ⚡ Ferrari: hoy se reúnen Elkann y Rivola por el puesto de Vasseur — CARRUSEL (3 imágenes)
+- Qué pasó: Corriere della Sera y otros medios reportan que Massimo Rivola (CEO de Aprilia Racing en MotoGP) se reúne hoy 20 dic con John Elkann; Antonello Coletta (jefe del WEC de Ferrari) habría rechazado repetidamente el cargo de F1; Ferrari y Aprilia no han confirmado nada. Posible anuncio lunes 21 dic (según algunas reconstrucciones; otras lo ponen en enero).
+- Por qué importa: define quién manda en la Scuderia con Hamilton y Leclerc antes del SF-27 (presentación 17 feb 2027 en Maranello; test Bahréin 24–27 feb).
+- Nivel de conversación: ALTO (prensa italiana e internacional, reacciones de ex pilotos, fans).
+- Datos clave: Vasseur renunció el 14 dic; Vigna (CEO) es team principal interino; Rivola fue director deportivo de Ferrari 2009–2016, luego Academy, en Aprilia desde 2019; Aprilia ganó su primer título de constructores de MotoGP en 2026 (GiveMeSport); Ferrari terminó 2.º con 545 puntos y 2 victorias; Togninalli (jefe de ingeniería de pista) también se fue.
+- Ventana: PUBLICAR HOY (si se confirma, mañana el tema se satura). Ángulo (distinto al video de Vasseur ya publicado): "Quién es Rivola y qué cambia: de ganar en MotoGP a dirigir a Hamilton y Leclerc", dejando claro que es reporte, no confirmación. Si hoy se confirma/desmiente, actualizar antes de programar.
+- Fuentes: https://sportbible.com/formula-1/ferrari/ferrari-team-principal-rejected-meeting-john-elkann-046519-20261220 · https://www.giornalemotori.com/2026/12/20/ferrari-oggi-il-vertice-elkann-rivola-in-ballo-autonomia-e-annuncio/ · https://f1chronicle.com/massimo-rivola-meet-ferrari-chairman-john-elkann/ · https://www.givemesport.com/ferrari-made-decision-replace-fred-vasseur-team-principal-massimo-rivola · https://grandprix.com/news/ferrari-confirms-togninallis-departure.html
+- Frescura: hoy (20 dic).
 
-### 2. ⚡ Wolff defiende a Antonelli tras la polémica por su video en Atreju; visita a Meloni el lunes
-- Qué pasó: el campeón envió un video a Atreju (evento de Fratelli d'Italia, partido de Meloni) y le llovieron críticas en Italia. Wolff, a La Gazzetta dello Sport: "Absolutely not" (no hubo intención política), "no hace política", y el lunes 21 dic ambos visitarán oficialmente a la primera ministra.
-- Por qué importa: primera crisis de imagen del campeón más joven de la historia; Wolff admite que "todo lo que dice o hace es escrutado".
-- Nivel de conversación: ALTO (GPBlog, Paddocknews24, News.GP, The Field; políticos italianos enfrentados).
-- Formato: CARRUSEL (breaking). Ventana: publicar hoy o mañana (el lunes la visita satura el tema).
-- Ángulo / cuidado: tema político; solo hechos y citas de Wolff, sin tomar postura ni opinar sobre Meloni. Alternativa: "El precio de ser campeón a los 20".
-- Fuentes: https://www.gpblog.com/en/news/wolff-breaks-silence-after-antonellis-video-triggers-political-backlash · https://www.paddocknews24.com/en/news-f1/f1-toto-wolff-defends-antonelli-after-atreju-video-and-reveals-meloni-meeting · https://www.news.gp/en/toto-wolff-defends-kimi-antonelli-following-political-controversy-in-italy
-- Frescura: 18–19 dic.
-
-### 3. ⚡ Horse Powertrain (Geely–Renault) presenta el F20: un híbrido que se mete donde iba el motor eléctrico
-- Qué pasó: el 17 dic Horse presentó el HORSE F20, unidad que sustituye el motor eléctrico delantero de un coche eléctrico para convertirlo en HEV, PHEV o EREV con cambios mínimos. Junta un motor 2.0 L de 4 cilindros, motor P1, transmisión híbrida dedicada (1 o 4 velocidades), motor P3 y electrónica de 800 V.
-- Datos: 185 kW (248 hp) y 400 Nm combinados (provisionales); producción en 2028 en Skövde, Suecia; Horse es 45 % Geely, 45 % Renault y 10 % Aramco (CarNewsChina).
-- Por qué importa: responde a la pregunta "¿el motor de combustión se muere?": se vuelve un módulo que se adapta a plataformas eléctricas.
-- Nivel de conversación: BAJO/MEDIO (prensa técnica).
-- Formato: VIDEO 30 s. Ventana: hoy o mañana a más tardar. Conecta con el EREV del 17 dic sin repetirlo.
-- Ángulo: "El motor que regresa como pieza de repuesto": qué es P1/P3 en una caja de piezas.
-- Fuentes: https://news.cision.com/horse-powertrain/r/horse-powertrain-reveals-horse-f20-hybrid-drive-unit,c4438165 · https://theevreport.com/horse-f20-hybrid-drive-unit-bev-platforms · https://carnewschina.com/2026/12/18/geely-and-renault-revealed-engine-designed-to-power-battery-electric-cars/
-- Frescura: 17–18 dic.
-
-### 4. ⚡ La ley que prohíbe autos chinos en EE. UU. espera la firma de Trump (posible el lunes 21)
-- Qué pasó: Cámara 405–7 (17 dic) tras el Senado por unanimidad (16 dic). Si Trump firma, desde el 1 ene 2027 y por al menos 15 años (hasta 2042) se prohíbe importar, fabricar y vender vehículos y hardware/software conectado de China, Rusia, Irán y Corea del Norte. Umbral de propiedad extranjera: 25 % hasta 2029 y 20 % desde 2030 (deja fuera a Mercedes-Benz). Multa mínima de 1.5 millones de dólares o 5 veces el valor por vehículo.
-- Por qué importa: Trump ha dicho que aceptaría autos chinos si se fabricaran en EE. UU., así que la firma NO es segura. China dijo que tomará "medidas".
+### 2. ⚡ BYD Denza Z: nuevo récord de eléctrico de producción en Nürburgring, 6:50.964 — VIDEO (20–30 s)
+- Qué pasó: Nürburgring confirmó el 17 dic la vuelta (hecha el 23 sep, Frank Stippler, Denza Z Racing): 4.569 s menos que el Porsche Taycan Turbo GT con Manthey Kit (6:55.533). Cuarto récord en ~18 meses.
+- Por qué importa: los récords de eléctricos caen cada pocos meses y ahora los pelean marcas chinas contra Porsche.
 - Nivel de conversación: ALTO.
-- Formato: CARRUSEL (breaking). Ventana: publicar hoy o mañana (el lunes se resuelve la firma y cambia el titular). Ángulo: "Qué dice la ley, qué falta y qué NO cambia hoy en los concesionarios".
-- Aviso: el menú del 18 dic ya proponía este tema; confirmar que no se publicó.
-- Fuentes: https://nimda.in/chinese-car-ban-congress-405-7-december-17/ · https://gsmglobalnews.com/article/d20261217-chinacarban1.html · https://www.koreajoongangdaily.com/business/us-move-on-chinese-car-ban-may-offer-korea-boost/13030586 · https://www.hawaiitribune-herald.com/2026/12/18/nation-world-news/ban-on-chinese-cars-makes-us-auto-market-envy-of-the-world/
-- Frescura: 17–18 dic.
+- Datos clave: 3 motores, 1,180 kW (1,582 hp), 0–100 km/h en 1.96 s, 336 km/h máx. en la recta Döttinger Höhe, neumáticos de calle GitiSport y solo jaula antivuelco como cambio; recarga en 9 min con Flash Charging (BYD). Cronología: Xiaomi SU7 Ultra 7:04.957 (abr 2025) → Yangwang U9 Xtreme 6:59.157 (ago 2025) → Porsche 6:55.533 (abr 2026) → Denza Z 6:50.964. Récord absoluto eléctrico: VW ID.R (6:05.336, prototipo). Precio en China desde 1,180,000 yuanes (~3.5 millones de pesos, El Economista). Lanzamiento en China a fines de dic (CnEVPost).
+- Ventana: PUBLICAR HOY O MAÑANA A MÁS TARDAR. Ángulo (ya hubo video Xiaomi vs Porsche): "La línea de tiempo de 14 segundos en 18 meses" con la cronología de récords, no solo el resumen.
+- Fuentes: https://electrek.co/2026/12/17/byd-denza-z-nurburgring-production-ev-record-porsche · https://cnevpost.com/2026/12/17/byd-reclaims-nurburgring-production-ev-lap-record-denza-z · https://media.byd.com/denza-z-sets-new-electric-production-car-lap-record-at-the-nurburgring-nordschleife/?lang=eng · https://www.heise.de/en/news/BYD-s-Denza-Z-sets-electric-car-record-on-Nuerburgring-Nordschleife-11565527.html · http://www.eleconomista.com.mx/autos/denza-z-racing-record-nurburgring-electrico-rapido-20261217-849530.html
+- Frescura: 17 dic (3 días); la cobertura sigue activa.
 
-### 5. ⚡ JetZero solicita a la FAA la certificación del Z4, avión de ala integrada
-- Qué pasó: el 17 dic entregó la solicitud de certificado de tipo tras 4 años de pláticas. Z4: ~250 pasajeros, hasta 5,000 millas náuticas (9,260 km), cabina y alas como una sola superficie que sustenta. Demostrador Jet1 (contrato de 235 millones de dólares de la USAF) volaría a finales de 2027; fábrica en Carolina del Norte desde 2028; servicio comercial a inicios de los 2030.
-- Por qué importa: es el rediseño más serio de la forma del avión en décadas; United tiene acuerdo condicionado por 100 aviones (aerospaceglobalnews).
-- Nivel de conversación: BAJO/MEDIO.
-- Formato: CARRUSEL. Ventana: hoy o mañana. Ángulo: aerodinámica con esencia de coches: "un avión que es un alerón gigante".
-- Aviso: también estaba en el menú del 18 dic; confirmar que no se publicó.
-- Fuentes: https://avweb.com/aviation-news/jetzero-files-for-z4-type-certification · https://aerospaceglobalnews.com/news/jetzero-z4-faa-type-certificate-application/ · https://aviationweek.com/aerospace/emerging-technologies/jetzero-submits-z4-blended-wing-body-faa-certification-application
-- Frescura: 17–18 dic.
+### 3. ⚡ Aranceles: Bronco Sport y Maverick hechos en México siguen con 25 % en EU — CARRUSEL (3 imágenes)
+- Qué pasó: la cumbre G20 en Doral, Florida, terminó sin acuerdo interino entre México y EU; el arancel de 25 % a vehículos hechos en México se mantiene. El 11 dic la USTR determinó bajo la sección 301 que México favorece exceso de capacidad industrial (abre la puerta a represalias).
+- Por qué importa (México): EU recibe ~2.7 de los 3.4 millones de ligeros que México exporta al año; la AMIA pide bajar el arancel de 25 % a 15 % (como Japón, Corea y la UE) y mantener el descuento por contenido estadounidense (tasa efectiva 7.5 %). Revisión del T-MEC en curso; Farley (Ford) pone en "50-50" que se extienda.
+- Nivel de conversación: MEDIO-ALTO (prensa económica, industria).
+- Datos clave: 25 % (sección 232); exportaciones a Canadá +46.8 % (4,947 pesados) y a Colombia +109.8 % (2,417) ene–nov; producción ene–nov −4.3 % y exportaciones −3.7 %, ventas internas +4.0 % (INEGI/AMDA vía El Comentario del Día).
+- Ventana: PUBLICAR HOY O MAÑANA. Ángulo: "Qué significa para los coches hechos en México y para tu precio", sin alarmismo; fechar el contenido.
+- Fuentes: https://fordinsider.com/2026/12/the-mavericks-tariff-bill-just-survived-the-g20/ · https://cdmxdispatch.com/mexico/mexico-built-ford-bronco-sport-maverick-keep-25-percent-us-tariff/ · https://www.informador.mx/economia/valvulas-de-escape-los-paises-que-salvarian-a-la-industria-automotriz-de-posibles-aranceles-de-eu-20261215-0153.html · https://comentariodeldia.com/2026/12/19/industria-automotriz-mexicana-cambia-de-ritmo-en-2026/
+- Frescura: 18–20 dic.
 
-### 6. BMW M3 eléctrico: 4 motores (uno por rueda), 625 kW y estreno el 6 ene en el CES
-- Qué pasó: BMW confirmó el 14 dic la presentación mundial del M3 eléctrico el 6 ene 2027 (7:15 am PST, CES, Las Vegas). Cifras preliminares: ~625 kW (~850 hp según BMW; otras notas dicen 838 hp, usar kW), 1,200 Nm, batería de más de 100 kWh y 800 V, carga de hasta ~420 kW, recuperación hasta ~540 kW, ~650 km WLTP / ~300 millas EPA.
-- Por qué importa: el M3 deja el motor de combustión que lo definió desde 1986; "Heart of Joy" controla el par rueda por rueda.
-- Nivel de conversación: ALTO (debate de puristas).
-- Formato: VIDEO 30–35 s. Sin ⚡ (5 días); ventana: antes del 6 ene. Ángulo: "850 hp, cero cilindros: qué hace cada motor en una curva" (usar siempre "cifras preliminares").
-- Fuentes: https://newsroom.bmwgroup.com/emea/ces-2027-world-premiere-of-the-new-bmw-m3 · https://www.automotiveworld.com/news/all-electric-bmw-m3-to-debut-at-ces-with-625-kw-output · https://theevreport.com/bmw-m3-electric-ces-2027-specs
-- Frescura: 14–15 dic.
+### 4. ⚡ GM abre en Carolina del Norte la fábrica del motor V8 de F1 para Cadillac (2030) — VIDEO corto (20–30 s) o carrusel
+- Qué pasó: el 18 dic GM Performance Power Units (GM + TWG) inauguró su sede de 238,000 pies² en Concord, N.C.; la ceremonia fue encender un V8 5.5 L atmosférico de LMDh de Cadillac en una de las celdas.
+- Por qué importa: es el primer programa de motor de F1 100 % estadounidense de la era moderna; Cadillac hoy usa motores Ferrari y fue el único equipo sin puntos en 2026 (The Race).
+- Nivel de conversación: MEDIO.
+- Datos clave: 9 celdas de dinamómetro + 6 de componentes + laboratorio de baterías; +72,000 pies² de la sede anterior = ~310,000 pies²; 325 empleados hoy, casi 500 hacia 2029; motor V8 turbo previsto para 2030 (la reglamentación V8 se adelantó a 2030).
+- Ventana: PUBLICAR HOY O MAÑANA A MÁS TARDAR. Ángulo (ya hubo carrusel "F1 vuelve a V8 en 2030"): enfocarse en la fábrica y qué hay dentro, y el contraste "motor de Ferrari hoy → propio en 2030".
+- Fuentes: https://www.cadillacf1team.com/news/gm-performance-power-units-opens-state-of-the-art-american-headquarters-advancing-the-cadillac-formula-1-r-teams-future · https://www.the-race.com/formula-1/cadillac-f1-2030-engine-factory-opens-in-us/ · https://racer.com/2026/12/18/gm-opens-defender-f1-power-unit-facility · https://www.autoweek.com/racing/formula-1/a74744012/gm-opens-new-engine-facility-as-cadillac-f1-targets-2030
+- Frescura: 18 dic.
 
-### 7. La Eurocámara vota suavizar el veto de 2035 a los coches de combustión
-- Qué pasó: el 15 dic el Parlamento Europeo aprobó su postura (363 a favor, 189 en contra, 102 abstenciones): la meta de CO₂ de 2035 baja de 100 % a 87.5 % de reducción (5 puntos sin condiciones y 7.5 puntos compensables con acero verde europeo, para llegar a 95 %). Los coches solo con combustibles renovables elegibles contarían como cero emisiones.
-- Por qué importa: aún NO es ley: falta la negociación con los países y la Comisión (propuso 90 %); los gobiernos siguen sin postura común (Politico).
-- Nota: las cifras 87.5 % y 95 % se leen distinto en distintos medios; explicar con cuidado "87.5 % + hasta 7.5 pts de compensación".
-- Nivel de conversación: ALTO.
-- Formato: CARRUSEL. Sin ⚡ (4 días). Ventana: hoy o mañana si se quiere aprovechar.
-- Fuentes: https://www.euronews.com/2026/12/15/meps-vote-to-scrap-eus-2035-combustion-engine-ban · https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban/ · https://ev.com/news/european-parliament-to-vote-december-15-on-2035-car-co2-target-87-5-percent-cut · https://dailyvolt.se/european-parliament-votes-to-cut-the-2035-car-co2-target-from-100-to-95-percent-and-let-cars-running-only-on-eligible-renewable-fuels-count-as-zero-emission/
-- Frescura: 15–18 dic.
+### 5. ⚡ Nio ET5 Touring: primer Nio de un solo motor, desde 278,800 yuanes — CARRUSEL (3 imágenes)
+- Qué pasó: lanzado el 19 dic (Nio Day, Wuhan). Primera vez que la marca principal ofrece tracción trasera de un motor; el precio de entrada baja 6.44 % con batería incluida. El CEO dice que los pedidos previos son récord para la marca (sin cifras).
+- Por qué importa: una marca premium china recorta precio y simplifica; muestra hacia dónde va el sedán/familiar eléctrico.
+- Nivel de conversación: MEDIO.
+- Datos clave: 278,800 yuanes (~US$41,600); 900 V (plataforma NT 3.0); distancia entre ejes +162 mm (3,050 mm); entregas en abril 2027 en China; sin fecha para Europa. Versión de un motor: 300 kW (402 hp), >800 km CLTC y 0–100 km/h <6 s son cifras de medios chinos (Xchuxing, citadas por CnEVPost) → "por confirmar" hasta ficha oficial.
+- Ventana: PUBLICAR HOY O MAÑANA. Ángulo: "Menos es más: por qué Nio quita un motor".
+- Fuentes: https://cnevpost.com/2026/12/19/nio-launches-all-new-et5t/ · https://cnevpost.com/2026/12/18/nio-3-trims-new-et5t-final-prices-dec-19/ · https://www.autonext.co/news?page=5 (nota "Nio ET5 Touring goes rear-drive…") · https://cnevpost.com/2026/12/20/nio-new-et5t-pre-orders-record-high-for-main-brand/
+- Frescura: 19 dic.
+
+### 6. Autos en México 2026: ventas internas +4 %, electrificados +44.9 % — CARRUSEL (o VIDEO si se quiere datos animados)
+- Qué pasó: acumulado enero–noviembre 2026: 1,432,788 ligeros vendidos (+4.0 %), producción 3,551,683 (−4.3 %), exportaciones 3,043,020 (−3.7 %). AMDA: 190,567 híbridos/eléctricos (+44.9 %), ~13.3 % del mercado.
+- Por qué importa: el mercado mexicano crece mientras la producción para exportación cae y se reordena (marcas chinas, aranceles).
+- Nivel de conversación: MEDIO.
+- Datos clave: Nissan 17.2 %, GM 12.7 %, Grupo VW 10.9 % de ventas; a ene–oct: híbridos convencionales 66.33 %, PHEV 17.75 %, eléctricos 15.92 % de los electrificados; eléctricos puros = 2.09 % del mercado. Marcas chinas: AMDA dice 11.7 % (solo las que reportan a INEGI) y ~17 % con estimaciones; otra nota da 23.2 % con otra definición → NO usar esa cifra sin aclarar la definición. Wuling planea producir Aveo/Groove en México desde 2027 (reporte de El Economista, por confirmar).
+- Ventana: sin urgencia (cifras de cierre de año salen en enero). Ya hubo video de híbridos/EV el 29 nov: ángulo nuevo = "un año después".
+- Fuentes: https://www.amda.mx/tres-de-siete-segmentos-con-variaciones-positivas-durante-noviembre-de-2026 · https://comentariodeldia.com/2026/12/19/industria-automotriz-mexicana-cambia-de-ritmo-en-2026/ · https://www.elhorizonte.mx/finanzas/adquieren-mayor-peso-autos-hibridos-y-electricos-en-mexico/6421453355 · https://energiaadebate.com/crece-45-4-venta-de-hibridos-y-electricos-en-enero-octubre/
+- Frescura: 8–19 dic.
+
+### 7. Baterías de sodio-ion pasan de laboratorio a entregas reales — VIDEO (crónica con datos)
+- Qué pasó: CATL empezó producción en lote de sistemas de almacenamiento de sodio-ion (primer envío a un proyecto de 100 MW/400 MWh, 10 dic); BYD puso en operación en el puerto de Qingdao el primer AGV portuario con baterías de sodio-ion (11 dic) y su gabinete MC Cube pasó la prueba de incendio UL 9540A-2026 (4 dic).
+- Por qué importa: alternativa al litio sin litio y con buen desempeño en frío; hoy es sobre todo almacenamiento y vehículos industriales, no coches de pasajeros (decirlo claro).
+- Nivel de conversación: BAJO-MEDIO.
+- Datos clave: ciclo de vida nominal de 15,000 ciclos en un sistema entregado en Hebei y hasta 10,000 ciclos en la 3.ª generación de BYD (declaración de la empresa); sodio-ion conserva >85 % de capacidad a −45 °C (profesor Hu Pei, China Daily). Mercado: oferta de cátodo "se relaja" (SMM, 16 dic).
+- Ventana: sin urgencia. Ángulo: "Qué es y qué NO es todavía".
+- Fuentes: https://cnevpost.com/2026/12/11/byd-deploys-sodium-ion-batteries-qingdao-port-agv · https://news.metal.com/newscontent/EXYCN2DPWYHCKZ47KBNLHFCLA5VFY2ASHDS5D7I-cathode-capacity-concentrated-release-combined-with-battery-cell-ramp-up-sodium-ion-battery-industry-chain-shifting-from-tight-balance-to-structural-easing-smm-analysis · https://regional.chinadaily.com.cn/eastlakehightechzone/2026-12/16/c_1237054.htm
+- Frescura: 4–16 dic.
 
 ### Descartadas / por confirmar (no entran al menú)
-- McLaren vendió su coche 2027 en 9,005,000 dólares en la subasta de RM Sotheby's (Abu Dhabi): solo RacingNews365 con cifra exacta → por confirmar.
-- Toyota invierte 2,000 millones de dólares en una planta Lexus EV en Shanghái: solo Bloomberg (OICA lo cita) → por confirmar.
-- UPS ordena 20 Boeing 777F/777-8F (8 + 12, opciones por 8 más): confirmado con Boeing, UPS, FlightGlobal; interés bajo para el canal.
-- México: Stellantis México quiere 115,000 ventas en 2027 y regresa Chrysler (feb 2027): una sola fuente (tusbuenasnoticias.com); ranking AMDA ene–nov (Versa 76,216; Aveo 64,374; Kia K3 55,073): una sola fuente (ejecentral). Buscar la 2ª fuente (AMDA/INEGI) si se quiere.
+- BYD Ti7 2027 en México, desde 1,180,000 pesos, 349 hp, batería LFP 26.6 kWh, 115 km eléctricos NEDC: solo 1 fuente (DMS Noticias) → por confirmar. Y BYD sigue con el lanzamiento en Australia (mediados de feb 2027) pese a la demanda de JLR (CnEVPost, 20 dic). Se podría armar un carrusel si aparece una 2.ª fuente.
+- WEC 2027: parrilla de 35 autos con Ford y McLaren en Hypercar: solo 1 agregador → por confirmar.
+- Project Rally One debuta en Rally Monte-Carlo (21–24 ene 2027) con Rossel y Lefebvre: 1 fuente agregada → por confirmar.
+- Aviación: no hubo noticia fuerte con 2 fuentes en 24–48 h (GE vuelo híbrido-eléctrico a >30,000 ft es resumen de fin de año con una sola fuente).
 
-## 🔧 TEMAS DE CONOCIMIENTO (evergreen)
+## 🔧 TEMAS DE CONOCIMIENTO (evergreen, sin ⚡)
 
-### 8. Torque vectoring: cómo un coche "dirige" con el par de cada rueda
-- Explica: qué es (repartir más o menos par a cada rueda de un eje, medido con volante, velocidad y guiñada), cómo se hacía con embragues o frenando la rueda interior y cómo un motor por rueda lo hace en milisegundos.
-- Engancha: conecta con el M3 eléctrico (noticia 6) y con por qué un coche "gira" mejor.
-- Formato: VIDEO. Fuentes: https://www.porsche.com/stories/innovation/porsche-explained-torque-vectoring/ · https://www.jdpower.com/cars/shopping-guides/what-is-torque-vectoring-in-a-car
+### 8. Cómo funciona un turbo (y por qué gira hasta ~200,000 rpm) — VIDEO
+- Qué se explicaría: turbina movida por el escape, eje común, compresor que mete más aire; wastegate y geometría variable; no está unido al cigüeñal.
+- Por qué engancha: "un ventilador movido por humo que gira 100 veces más rápido que tu motor".
+- Datos clave: turbina y compresor giran hasta ~200,000 rpm (Car and Driver); la velocidad del turbo no tiene relación fija con el cigüeñal (LeadTurbo); el compresor calienta el aire, por eso el intercooler.
+- Fuentes: https://www.caranddriver.com/features/a20772202/how-turbochargers-work · https://www.cummins.com/en-na/components/turbochargers/how-a-turbocharger-works · https://www.leadturbo.ca/en/technical-guides/how-a-turbocharger-works-parts-and-functions
 
-### 9. Híbridos P0, P1, P2, P3, P4: dónde va el motor eléctrico
-- Explica: la letra marca la posición del motor eléctrico (P0 en la banda, P1 en el cigüeñal, P2 entre motor y caja, P3 a la salida de la caja, P4 en el otro eje) y qué cambia en cada una.
-- Engancha: conecta con el Horse F20 (noticia 3), que usa P1 + P3.
-- Nota: no hay terminología única en la industria (Lubes'N'Greases); aclararlo.
-- Formato: VIDEO o CARRUSEL. Fuentes: https://en.wikipedia.org/wiki/Hybrid_vehicle_drivetrain · https://www.lubesngreases.com/electric-vehicles/report/reference/hybrid-e-motor-positions · https://www.borgwarner.com/docs/default-source/default-document-library/hybrid-vehicle-technologies-brochure.pdf?sfvrsn=d57c823c_6
+### 9. Cómo frena un F1: de 336 a 89 km/h en 2.75 s — VIDEO
+- Qué se explicaría: discos de carbono, 1,000+ °C, ventilación, ventana de temperatura, frenado con MGU-K en el eje trasero.
+- Por qué engancha: números extremos y contraintuitivo (los frenos funcionan mejor muy calientes).
+- Datos clave: Monza, Rettifilo: 209 mph a 55 mph en 2.75 s y 350 m, pico ~5.5 G (Motorsport.com); discos >1,000 °C, hasta ~1,200 °C en frenadas fuertes; ventana útil ~350–550 °C (Brembo); disco de F1 ~1.6 kg vs ~25 kg de uno de calle; hasta 1,100 orificios de 3 mm (Raceteq).
+- Fuentes: https://www.motorsport.com/f1/news/explaining-the-complicated-art-of-f1-braking/10852462 · https://www.brembo.com/en/motorsport/formula1/ventilation-holes · https://www.raceteq.com/articles/2024/07/inside-formula-1-brakes-the-science-and-materials-behind-how-f1-cars-decelerate · https://www.f1technical.net/articles/2
+- Nota: ángulo distinto al video de aerodinámica F1 ya publicado.
 
-### 10. Cómo frena un F1: de 336 a 89 km/h en 2.75 s
-- (Verificado ayer; reconfirmar al producir.) Discos de carbono (1.6 kg vs ~25 kg de uno de calle), hasta ~1,200 °C, ventana de trabajo 350–550 °C (Brembo), pico ~5.5 G. Monza: 209→55 mph (≈336→89 km/h) en 2.75 s y 350 m. Aclarar que es frenado de fricción (el regenerativo va aparte).
-- Formato: VIDEO. Fuentes: https://www.autosport.com/f1/news/explaining-the-complicated-art-of-f1-braking/10852436/ · https://www.raceteq.com/articles/2024/07/inside-formula-1-brakes-the-science-and-materials-behind-how
+### 10. Efecto suelo: el coche que "se pega" al asfalto sin alas — VIDEO
+- Qué se explicaría: túneles Venturi bajo el piso, aire más rápido = menos presión (Bernoulli), difusor; Lotus 79 (1978), prohibido tras 1982, regreso en 2022.
+- Por qué engancha: la mayor parte de la carga viene de abajo y casi sin arrastre; historia de faldones y prohibición.
+- Datos clave: piso y difusor aportan 60–65 % de la carga en un F1 moderno (F1technical); en 2022 el coche pierde ~4 % de carga a 20 m detrás de otro vs ~35 % antes (Formula1.com); piso plano 1983–2022 (Raceteq). No afirmar nada del reglamento 2026.
+- Fuentes: https://racer.com/racerpedia/technical-explainers/what-is-ground-effect · https://www.formula1.com/en/latest/article/10-things-you-need-to-know-about-the-all-new-2022-f1-car.4OLg8DrXyzHzdoGrbqp6ye · https://www.f1technical.net/features/21667 · https://www.raceteq.com/articles/2024/08/venturi-tunnels-explainer
 
-### 11. Cómo funciona un turbo (y por qué el de F1 gira hasta 150,000 rpm)
-- (Verificado ayer; reconfirmar al producir.) La turbina mueve un compresor con el escape; aire más denso = más potencia. Límite F1 2026: 150,000 rpm (reglamento FIA); turbos comerciales: Garrett lista 165,000 rpm en el G30-660.
-- Formato: VIDEO. Fuentes: https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_21_-_2026-10-19.pdf · https://www.things-workshop.com/explore/how-does-a-turbocharger-work
+### 11. Híbrido de Toyota: el engrane planetario que reparte la potencia — VIDEO
+- Qué se explicaría: un solo juego de engranes planetarios une motor de gasolina, generador y motor eléctrico; actúa como transmisión continua sin cambios.
+- Por qué engancha: "el truco mecánico detrás de millones de híbridos" en México (los híbridos convencionales son el 66 % de los electrificados).
+- Datos clave: el dispositivo divide la potencia en una vía mecánica a las ruedas y otra eléctrica vía generador (Toyota; ORNL/OSTI); permite que el motor trabaje cerca de su régimen óptimo sin importar la velocidad del auto (OSTI); en el Prius 2004 el motor va al portaplanetas, el motor eléctrico a la corona y el generador al sol.
+- Fuentes: https://global.toyota/en/detail/7889139 · https://www.osti.gov/servlets/purl/921783 · Fundamentals of Automotive and Engine Technology (Bosch, PDF) 
 
-### 12. ¿Qué pasa cuando "se avienta una biela"?
-- (Verificado ayer; reconfirmar al producir.) La biela convierte el vaivén del pistón en giro del cigüeñal; una rota suele perforar el bloque. Causas: exceso de revoluciones, choque pistón-válvula, falla de lubricación. A 10,000 rpm la inercia del pistón es enorme (Engine Builder).
-- Formato: VIDEO. Fuentes: https://www.enginebuildermag.com/2017/03/preventing-connecting-rod-failures · https://motorgrail.com/features/how-pistons-rods-and-rings-work
+### 12. La biela: la pieza que convierte explosiones en giro (y qué pasa si se rompe) — VIDEO
+- Qué se explicaría: une pistón y cigüeñal; extremo chico/grande, cojinete, tapa y tornillos; fuerzas que crecen con el cuadrado de las rpm.
+- Por qué engancha: "la biela que sale por el bloque" es de las fallas más temidas; explica por qué existe la zona roja.
+- Datos clave: convierte movimiento lineal en rotación (Britannica, Wikipedia); sufre fuerzas de compresión, tracción y cortante proporcionales a rpm² (Wikipedia); necesita ser rígida pero ligera para reducir la inercia (manual de motores de aviación, FAA/DOT). POR VERIFICAR antes de construir: causas típicas de rotura (falta de aceite, sobrerrevolucionado, tornillos de biela) con 2 fuentes de ingeniería; hoy solo está confirmada la parte de función y fuerzas.
+- Fuentes: https://www.britannica.com/technology/connecting-rod · https://en.wikipedia.org/wiki/Connecting_rod · https://www.sciencedirect.com/topics/engineering/connecting-rods
 
 ---
-Selección sugerida para las 3 pm (reglas: polémica/recencia, máx. 3): 2 (Antonelli, carrusel) + 4 (ley autos chinos, carrusel) + 1 (Johnson/Bowman, video) o 6 (BMW M3, video) si se prefiere más impacto técnico. Si falta tema fuerte, completar con 8 o 9 (se conectan con 6 y 3).
+Cierre: "Dime cuál(es) hacemos hoy (máximo 3), cuáles guardo para otro día o cuáles pospongo. Si no contestas antes de las 3 pm, a esa hora elijo yo con tus reglas (las más polémicas o recientes, máximo 3, y completo con temas de conocimiento) y las programo."
+
+Sugerencia para la selección automática de las 3 pm (por nivel de conversación y frescura): 1 (Ferrari/Rivola, revisar si ya se confirmó), 2 (Denza Z) y 3 (aranceles México) o 4 (Cadillac); completar con 9 (frenos F1) si hace falta un tema de conocimiento.
